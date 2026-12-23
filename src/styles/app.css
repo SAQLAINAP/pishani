@@ -416,7 +416,7 @@ button.slab:active,
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 14px;
-  font-size: 10px;
+  font-size: 11px;
 }
 .section-chips span {
   padding: 3px 6px;
@@ -435,7 +435,9 @@ button.slab:active,
   line-height: 1.35;
   opacity: 0.75;
 }
-@container (max-width: 330px) {
+/* Narrow phones: stack art above the copy so a long title (BANGALORE) fits.
+   A media query on purpose: a container query can't style its own container. */
+@media (max-width: 359px) {
   .deck.wide {
     flex-direction: column;
     align-items: stretch;
@@ -506,6 +508,43 @@ button.slab:active,
 .deck.mix .mix-copy {
   flex: 1;
   min-width: 0;
+}
+
+.prose {
+  margin: 0;
+  max-width: 56ch;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.55;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: 0.85;
+}
+
+/* Desktop pointers get a small lift on deck slabs; touch keeps the press-in only. */
+@media (hover: hover) and (pointer: fine) {
+  button.slab.deck:not(.mix):hover {
+    transform: translate(-2px, -2px);
+    box-shadow: calc(var(--drop) + 2px) calc(var(--drop) + 2px) 0 var(--shadow);
+  }
+  button.slab.deck:not(.mix):active {
+    transform: translate(var(--drop), var(--drop));
+    box-shadow: 0 0 0 var(--shadow);
+  }
+}
+
+/* One short entrance when the app opens: the shelves rise in a quick stagger
+   (transform and opacity only; 40 ms steps keep the whole thing near half a second). */
+@keyframes shelf-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+.home.intro .mix-row,
+.home.intro .shelf {
+  animation: shelf-in 300ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  animation-delay: calc(var(--i, 0) * 40ms);
 }
 
 .legend {
@@ -1811,6 +1850,7 @@ button.slab.dialog:active {
   *::after {
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
     transition-duration: 1ms !important;
   }
 }

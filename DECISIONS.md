@@ -102,6 +102,12 @@ Your feedback was that looking up felt weaker than nodding down, and that some t
 - **How it was checked:** every new item went through web search, and the helper scripts validated format and rejected duplicates against every bank. Items that sources disagreed on (box-office numbers, contested dates) were dropped, and questions carry the year instead of saying "latest".
 - **Known limit:** supporting-cast and composer credits were sometimes written from memory. A wrong one is a data fix in `src/data/quiz/`.
 
+### 2l. UI audit pass (v0.7.1)
+- **Bug:** the stacking rule for wide slabs was a container query aimed at the slab that is itself the container, which can never match. A 320 px phone clipped "BANGALORE". It is now a media query (under 360 px the art sits above the copy).
+- **Legibility:** section chips went from 10 to 11 px. "How to play" is sentence case in the body font instead of an all-caps mono block, and now mentions Quiz mode. The page is titled "Settings" to match the button that opens it.
+- **Motion, kept small:** a one-time staggered rise of the shelves when the app opens (transform and opacity only, 300 ms, 40 ms steps, about half a second in all) and a 2 px lift on deck slabs for mouse pointers only (touch keeps the press-in). Reduced motion removes the delays as well as the durations. No animation library was added: the project already animates with CSS keyframes.
+- **Left alone:** Reset already needs a second tap, and there were no sub-44 px tap targets or horizontal overflow at 320 px.
+
 ### 3. Tilt mode starts itself
 The countdown starts once the phone has been held upright for 0.9 s. Holding it naturally in your hand tips the screen back and doesn't trigger it. You can also tap to start.
 

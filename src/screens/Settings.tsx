@@ -42,7 +42,7 @@ export function Settings({ onBack }: { onBack: () => void }) {
         <button className="slab back tone-paper mono" onClick={onBack}>
           ← Decks
         </button>
-        <h1>Setup</h1>
+        <h1>Settings</h1>
 
         <div className="row">
           <span className="label">
@@ -142,10 +142,14 @@ export function Settings({ onBack }: { onBack: () => void }) {
 
         <section className="history">
           <div className="section-label mono">How to play</div>
-          <p className="mono" style={{ fontSize: 12, lineHeight: 1.7, margin: 0 }}>
+          <p className="prose">
             One player holds the phone on their forehead, screen facing out. Everyone else shouts clues,
             acts, hums — anything but saying the word. Tilt mode: nod down if you got it, look up to
             pass. Swipe mode: swipe down for correct, up to pass. Most correct before the buzzer wins.
+          </p>
+          <p className="prose" style={{ marginTop: 12 }}>
+            Quiz mode: put the phone in the middle. A question appears, the clock ticks down, and the
+            answer drops at zero, so lock yours in before the buzzer.
           </p>
         </section>
       </main>

@@ -30,6 +30,9 @@ const WIDE = new Set(['mcu'])
 const byId = new Map(DECKS.map((d) => [d.id, d]))
 const indexOf = (d: PlayableDeck) => DECKS.indexOf(d) + 2
 
+/** The entrance plays once per app open, not every time you come back to Home. */
+let introPlayed = false
+
 function toggleTheme() {
   const dark = document.documentElement.dataset.theme === 'dark'
   store.updateSettings({ theme: dark ? 'light' : 'dark' })
@@ -39,6 +42,11 @@ export function Home({ onStart, onSettings }: { onStart: (s: RoundSpec) => void;
   const save = useSave()
   const [picked, setPicked] = useState<{ deck: PlayableDeck; index: number } | null>(null)
   const [leaving, setLeaving] = useState(false)
+  const [intro] = useState(() => {
+    const first = !introPlayed
+    introPlayed = true
+    return first
+  })
 
   // Back on Home asks before quitting; back again (or Stay) dismisses the ask.
   // An open setup sheet registers its own handler on top of this one.
@@ -51,7 +59,7 @@ export function Home({ onStart, onSettings }: { onStart: (s: RoundSpec) => void;
           <span key={i} />
         ))}
       </div>
-      <main className="home" style={{ position: 'relative' }}>
+      <main className={`home ${intro ? 'intro' : ''}`} style={{ position: 'relative' }}>
         <header className="masthead">
           <div className="masthead-top">
             <button className="slab icon-btn tone-paper" onClick={toggleTheme} aria-label="Toggle dark mode">
@@ -74,12 +82,12 @@ export function Home({ onStart, onSettings }: { onStart: (s: RoundSpec) => void;
           </div>
         </header>
 
-        <div className="decks mix-row">
+        <div className="decks mix-row" style={{ '--i': 0 } as React.CSSProperties}>
           <DeckSlab deck={MIX} index={1} best={save.best[MIX.id]} onPick={setPicked} />
         </div>
 
-        {SHELVES.map((shelf) => (
-          <section className="shelf" key={shelf.title} aria-label={shelf.title}>
+        {SHELVES.map((shelf, n) => (
+          <section className="shelf" key={shelf.title} aria-label={shelf.title} style={{ '--i': n + 1 } as React.CSSProperties}>
             <h2 className="section-label">{shelf.title}</h2>
             <div className="decks">
               {shelf.ids.map((id) => {
@@ -90,7 +98,7 @@ export function Home({ onStart, onSettings }: { onStart: (s: RoundSpec) => void;
           </section>
         ))}
 
-        <section className="shelf" aria-label="Quizmaster only">
+        <section className="shelf" aria-label="Quizmaster only" style={{ '--i': SHELVES.length + 1 } as React.CSSProperties}>
           <h2 className="section-label">Quizmaster only</h2>
           <div className="decks">
           {QUIZ_ONLY.map((d, i) => (
