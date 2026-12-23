@@ -563,4 +563,8 @@ export const cities: QuizQuestion[] = [
   { q: 'Which Belgian city is famous for its medieval canals and is called the Venice of the North?', a: 'Bruges', wrong: ['Ghent', 'Antwerp', 'Liège'] },
   { q: 'Which Belgian city has the Manneken Pis statue?', a: 'Brussels', wrong: ['Antwerp', 'Bruges', 'Ghent'] },
   { q: 'Which Belgian town was the site of Napoleon\'s final defeat in 1815?', a: 'Waterloo', wrong: ['Austerlitz', 'Leipzig', 'Ypres'] },
+  { q: "Mumbai's first fully underground metro, Line 3, is known by which colour?", a: 'Aqua Line', wrong: ['Red Line', 'Blue Line', 'Yellow Line'] },
+  { q: "Bengaluru's Yellow Line connects RV Road to which southern area?", a: 'Bommasandra', wrong: ['Whitefield', 'Yelahanka', 'Kengeri'] },
+  { q: "Which tech hub does Bengaluru's Yellow Line serve on its way to Bommasandra?", a: 'Electronics City', wrong: ['Manyata Tech Park', 'Embassy Golf Links', 'Bagmane Tech Park'] },
+  { q: "Navi Mumbai's new international airport was opened in which year?", a: '2025', wrong: ['2023', '2021', '2027'] },
 ]

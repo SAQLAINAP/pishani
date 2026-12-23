@@ -333,4 +333,6 @@ export const bangaloreMisc: QuizQuestion[] = [
   { q: 'The 2014 Malayalam hit about three cousins moving to the city is called what?', a: 'Bangalore Days', wrong: ['Premam', 'Ustad Hotel', 'Charlie'] },
   { q: 'The Kannada film industry is popularly nicknamed what?', a: 'Sandalwood', wrong: ['Kollywood', 'Tollywood', 'Mollywood'] },
   { q: 'Which Kannada new year festival is celebrated with bevu-bella (neem and jaggery)?', a: 'Ugadi', wrong: ['Sankranti', 'Deepavali', 'Dasara'] },
+  { q: "Namma Metro's Yellow Line was inaugurated by PM Modi in which year?", a: '2025', wrong: ['2023', '2021', '2027'] },
+  { q: "How many stations does Bengaluru's Yellow Line (RV Road to Bommasandra) have?", a: '16', wrong: ['12', '20', '24'] },
 ]

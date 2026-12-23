@@ -35,6 +35,7 @@ const EXPORT_TO_DECK: Record<string, string> = {
   animals: 'animals',
   gk: 'gk',
   // Quiz-only categories.
+  mcu: 'mcu',
   tech: 'tech',
   health: 'health',
   finance: 'finance',

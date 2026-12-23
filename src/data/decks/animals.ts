@@ -494,5 +494,9 @@ export const animals: Deck = {
     'Iguanodon',
     'Passenger Pigeon',
     'Coelacanth',
+    'Moo Deng',
+    'Pygmy Hippo',
+    'Pesto the Penguin',
+    'Cheetah Cub',
   ],
 }

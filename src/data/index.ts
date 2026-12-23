@@ -15,6 +15,7 @@ import { actions } from './decks/actions'
 import { sports } from './decks/sports'
 import { animals } from './decks/animals'
 import { landmarks } from './decks/landmarks'
+import { superheroes } from './decks/superheroes'
 import { moviesHindi } from './decks/moviesHindi'
 import { moviesKannada } from './decks/moviesKannada'
 import { moviesTamil } from './decks/moviesTamil'
@@ -82,6 +83,7 @@ const ORDER: Deck[] = [
   brandsIntl,
   landmarks,
   animals,
+  superheroes,
   actions,
 ]
 
@@ -158,6 +160,16 @@ export const QUIZ_ONLY: PlayableDeck[] = [
     tag: 'Quiz only',
     blurb: 'Empires, wars, treaties and the maps they drew.',
     tone: 'stone',
+    beta: true,
+  }),
+  // Wide slab on Home (see WIDE in screens/Home.tsx): 6 regular slabs + this
+  // one fills both the 2-up phone grid and the 4-up desktop grid.
+  quizDeck({
+    id: 'mcu',
+    title: 'MCU',
+    tag: 'Quiz only',
+    blurb: 'Infinity Stones, Avengers and every post-credits scene in between.',
+    tone: 'ink',
     beta: true,
   }),
 ]

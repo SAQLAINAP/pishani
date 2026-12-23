@@ -517,5 +517,10 @@ export const foodsIndian: Deck = {
     'Churma Ladoo',
     'Sohan Halwa',
     'Makhana Kheer',
+    'Doodh Soda',
+    'Aalam Soda',
+    'Bishnupur Motichoor Laddoo',
+    'Sada Bonde',
+    'Warangal Chapata Chilli',
   ],
 }

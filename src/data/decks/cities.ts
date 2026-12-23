@@ -536,5 +536,8 @@ export const cities: Deck = {
     'Vatican City',
     'Bergen',
     'Aberdeen',
+    'Nusantara',
+    'Dholera',
+    'Aqua Line',
   ],
 }

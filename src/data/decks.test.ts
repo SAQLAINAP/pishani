@@ -4,8 +4,8 @@ import { DECKS, MIX, QUIZ_ONLY, SECTIONS } from './index'
 import { QUIZ_DECK_IDS, quizFor } from './quiz'
 
 describe('decks', () => {
-  it('has 17 decks (plus sections) with unique ids', () => {
-    expect(DECKS).toHaveLength(17)
+  it('has 18 decks (plus sections) with unique ids', () => {
+    expect(DECKS).toHaveLength(18)
     const ids = [...DECKS, ...SECTIONS, ...QUIZ_ONLY, MIX].map((d) => d.id)
     expect(new Set(ids).size).toBe(ids.length)
   })

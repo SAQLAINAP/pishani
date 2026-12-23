@@ -506,4 +506,9 @@ export const foodsIntl: QuizQuestion[] = [
   { q: 'Which country produces the most olive oil?', a: 'Spain', wrong: ['Italy', 'Greece', 'Turkey'] },
   { q: 'Pierogi are often filled with potato and what?', a: 'Cheese', wrong: ['Rice', 'Fish', 'Chocolate'] },
   { q: 'Hungarian goulash is flavoured mainly with which spice?', a: 'Paprika', wrong: ['Cumin', 'Turmeric', 'Nutmeg'] },
+  { q: 'Which chocolate bar filled with pistachio cream and crispy kataifi went viral worldwide in 2025?', a: 'Dubai chocolate', wrong: ['Swiss Toblerone', 'Belgian truffle', 'Turkish delight bar'] },
+  { q: 'Dubai chocolate bars are typically filled with pistachio cream and what crispy pastry?', a: 'Kataifi (kunafa)', wrong: ['Phyllo', 'Puff pastry', 'Wafer'] },
+  { q: 'Which green Japanese tea powder drink boomed on social media in 2025?', a: 'Matcha', wrong: ['Hojicha', 'Genmaicha', 'Sencha'] },
+  { q: "Which spicy-sweet condiment became one of 2025's most searched food trends?", a: 'Hot honey', wrong: ['Sriracha mayo', 'Maple mustard', 'Chilli jam'] },
+  { q: 'Which Korean fermented chilli paste was a viral 2025 noodle trend?', a: 'Gochujang', wrong: ['Doenjang', 'Kimchi', 'Ssamjang'] },
 ]

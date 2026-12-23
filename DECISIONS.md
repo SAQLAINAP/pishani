@@ -90,6 +90,18 @@ Your feedback was that looking up felt weaker than nodding down, and that some t
 - **Breathing room:** larger gutter and card padding, quieter grid hairlines and board-form texture, a smaller deck index, and best scores shown only once there is one.
 - **Content accuracy:** the banks were written in batches and checked by script (format, length, duplicates), not fact-checked line by line. A wrong answer is a data fix in `src/data/quiz/`, not a code change.
 
+### 2j. MCU (beta) and Superheroes
+- **Two decks, not one:** MCU is quiz-only (about 150 questions, flagged BETA like the other newer categories). Superheroes is a normal Tilt/Swipe deck of about 260 characters (Marvel, DC, X-Men, Spider-Verse, animation, anime, Indian heroes) and has no quiz.
+- **Only what can be acted:** names a table can recognise and mime. Variants, villains and one-word names that are also everyday words (Fred, Wasabi) were cut.
+- **No studio artwork:** the pictograms are generic (a caped figure; a ring of six stones) and nothing from a film is bundled.
+- **Layout:** MCU is a wide slab, so the six quiz slabs plus MCU fill both the 2-up phone grid and the 4-up desktop grid. Actions went back to a regular slab so Wild cards is four slabs.
+- **Scope:** MCU questions cover releases up to 2024 and avoid box-office or "latest" facts.
+
+### 2k. Fresh content pass (v0.7.0)
+- **What:** the banks were written with knowledge up to about the end of 2024, so a pass added 2025 to 2026 releases (Hindi, Kannada, Tamil, Telugu, Malayalam and English films), sports results, new people and brands, and settled news for the knowledge banks.
+- **How it was checked:** every new item went through web search, and the helper scripts validated format and rejected duplicates against every bank. Items that sources disagreed on (box-office numbers, contested dates) were dropped, and questions carry the year instead of saying "latest".
+- **Known limit:** supporting-cast and composer credits were sometimes written from memory. A wrong one is a data fix in `src/data/quiz/`.
+
 ### 3. Tilt mode starts itself
 The countdown starts once the phone has been held upright for 0.9 s. Holding it naturally in your hand tips the screen back and doesn't trigger it. You can also tap to start.
 

@@ -325,13 +325,10 @@ button.slab:active,
   }
 }
 
-/* Large screens: shelves of 2 or 4 fill a 4-up row; Quizmaster (6) runs 3-up. */
+/* Large screens: every shelf is laid out in fours (a wide slab counts as two). */
 @media (min-width: 720px) {
   .decks {
     grid-template-columns: repeat(4, 1fr);
-  }
-  .decks.three {
-    grid-template-columns: repeat(3, 1fr);
   }
 }
 @media (min-width: 1100px) {

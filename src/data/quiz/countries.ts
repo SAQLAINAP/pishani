@@ -488,4 +488,9 @@ export const countries: QuizQuestion[] = [
   { q: 'Which Southeast Asian country was never colonised by a European power?', a: 'Thailand', wrong: ['Cambodia', 'Myanmar', 'Malaysia'] },
   { q: 'Liberia was founded by freed slaves from which country?', a: 'USA', wrong: ['UK', 'France', 'Brazil'] },
   { q: 'Liberia\'s capital Monrovia is named after which US president?', a: 'James Monroe', wrong: ['George Washington', 'Thomas Jefferson', 'John Adams'] },
+  { q: 'Which country adopted the euro as its currency on 1 January 2026?', a: 'Bulgaria', wrong: ['Romania', 'Poland', 'Hungary'] },
+  { q: 'Pope Leo XIV, elected in 2025, is the first pope from which country?', a: 'United States', wrong: ['Peru', 'Italy', 'Argentina'] },
+  { q: "Who became Japan's first female prime minister in October 2025?", a: 'Sanae Takaichi', wrong: ['Yuriko Koike', 'Shinzo Abe', 'Fumio Kishida'] },
+  { q: "Which country's capital is planned to move to Nusantara?", a: 'Indonesia', wrong: ['Malaysia', 'Philippines', 'Thailand'] },
+  { q: "Which country's prime minister since 2025 is Mark Carney?", a: 'Canada', wrong: ['Australia', 'New Zealand', 'United Kingdom'] },
 ]

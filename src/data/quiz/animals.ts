@@ -568,4 +568,11 @@ export const animals: QuizQuestion[] = [
   { q: 'A relationship where two species both benefit, like clownfish and anemones, is called what?', a: 'Mutualism', wrong: ['Parasitism', 'Predation', 'Competition'] },
   { q: 'Which fish cleans parasites from the mouths of larger fish at "cleaning stations"?', a: 'Cleaner wrasse', wrong: ['Clownfish', 'Remora', 'Angelfish'] },
   { q: 'Which fish attaches to sharks with a sucker on its head to hitch a ride?', a: 'Remora', wrong: ['Pilot fish', 'Cleaner wrasse', 'Lamprey'] },
+  { q: 'Which baby pygmy hippo from a Thai zoo became a global viral star?', a: 'Moo Deng', wrong: ['Moo Ping', 'Haggis', 'Pesto'] },
+  { q: "Moo Deng lives at which country's Khao Kheow Open Zoo?", a: 'Thailand', wrong: ['Vietnam', 'Indonesia', 'Malaysia'] },
+  { q: 'Which Indian-born cheetah at Kuno became the first of her kind to give birth to cubs?', a: 'Mukhi', wrong: ['Jwala', 'Asha', 'Gamini'] },
+  { q: 'Mukhi, the first India-born cheetah to have cubs, was born to which cheetah?', a: 'Jwala', wrong: ['Asha', 'Sasha', 'Gamini'] },
+  { q: 'Which national park, besides Kuno, now hosts cheetahs in Madhya Pradesh?', a: 'Gandhi Sagar', wrong: ['Panna', 'Bandhavgarh', 'Kanha'] },
+  { q: 'From which country did India bring cheetahs in 2022?', a: 'Namibia', wrong: ['Kenya', 'Botswana', 'Tanzania'] },
+  { q: 'Which giant king penguin chick from a Melbourne aquarium became an internet star?', a: 'Pesto', wrong: ['Gentoo', 'Pingu', 'Feather'] },
 ]

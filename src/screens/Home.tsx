@@ -15,7 +15,7 @@ const pad = (n: number) => String(n).padStart(2, '0')
 
 /**
  * Home is grouped into short shelves instead of one long wall of slabs.
- * Wide slabs (collections, and Actions) take the full row on a phone and two
+ * Wide slabs (collections, and MCU) take the full row on a phone and two
  * columns on a 4-up desktop grid; every shelf is laid out so neither grid
  * ever leaves a hole.
  */
@@ -24,9 +24,9 @@ const SHELVES: { title: string; ids: string[] }[] = [
   { title: 'Stars', ids: ['actors-in', 'actors-intl', 'singers-in', 'sports'] },
   { title: 'Places', ids: ['blr', 'cities', 'countries'] },
   { title: 'Food & brands', ids: ['foods-in', 'foods-intl', 'brands-in', 'brands-intl'] },
-  { title: 'Wild cards', ids: ['landmarks', 'animals', 'actions'] },
+  { title: 'Wild cards', ids: ['landmarks', 'animals', 'superheroes', 'actions'] },
 ]
-const WIDE = new Set(['actions'])
+const WIDE = new Set(['mcu'])
 const byId = new Map(DECKS.map((d) => [d.id, d]))
 const indexOf = (d: PlayableDeck) => DECKS.indexOf(d) + 2
 
@@ -92,7 +92,7 @@ export function Home({ onStart, onSettings }: { onStart: (s: RoundSpec) => void;
 
         <section className="shelf" aria-label="Quizmaster only">
           <h2 className="section-label">Quizmaster only</h2>
-          <div className="decks three">
+          <div className="decks">
           {QUIZ_ONLY.map((d, i) => (
             <DeckSlab key={d.id} deck={d} index={DECKS.length + 2 + i} best={undefined} onPick={setPicked} />
           ))}
@@ -197,6 +197,7 @@ function DeckSlab({
           <span className="wide-copy">
             <span className="deck-head mono">
               <span>{pad(index)}</span>
+              {deck.beta && <span className="beta">Beta</span>}
               {best !== undefined && <span className="best">Best {best}</span>}
             </span>
             <span className="deck-title">{deck.title}</span>

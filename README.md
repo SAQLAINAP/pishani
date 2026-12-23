@@ -48,7 +48,7 @@ Put the phone in the middle of the group.
 - **Categories:** every deck except Actions has a quiz (you can't quiz a mime), with roughly 500 questions each, apart from Taglines & Logos (about 400). A **Quizmaster only** section adds:
   - **General Knowledge**
   - **Taglines & Logos:** slogans, film dialogues, catchphrases, and simplified logo sketches drawn in-app. No trademarked artwork is bundled.
-  - Four **BETA** categories: Tech & Software, Medic & Health, Finance & Econ, History & Geopolitics.
+  - Five **BETA** categories: Tech & Software, Medic & Health, Finance & Econ, History & Geopolitics, and **MCU** (about 150 questions on the Marvel films and Disney+ series).
 
 In tilt mode the countdown starts by itself once the phone is held upright on a forehead, or you can tap to start. If the device has no motion sensor (a desktop, say), the round falls back to swipe plus on-screen buttons. On a keyboard, ↓ or Space means correct and ↑ means pass.
 
@@ -64,7 +64,8 @@ In tilt mode the countdown starts by itself once the phone is held upright on a 
 | Cities · World | Countries · World |
 | Landmarks · Famous Places | Sports Stars · Cricket + Global |
 | Bangalore (Restaurants, Areas, Landmarks, Misc) | |
-| Animals · Wild + Home | Actions · Act It Out |
+| Animals · Wild + Home | Superheroes · Marvel, DC, Desi |
+| Actions · Act It Out | |
 
 Most decks have around 500 cards, most popular first. Movies · Indian and Bangalore are collections: tap one and choose a section, or play **All** of them shuffled together. Countries is the exception: it has every UN member state plus Vatican City.
 

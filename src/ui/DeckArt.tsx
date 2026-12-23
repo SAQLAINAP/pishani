@@ -174,6 +174,44 @@ const ART: Record<string, () => React.JSX.Element> = {
     </>
   ),
 
+  // A caped hero mid-pose against the skyline, red sun behind.
+  superheroes: () => (
+    <>
+      <circle cx="92" cy="24" r="15" {...T} />
+      <rect x="6" y="46" width="16" height="26" {...T} />
+      <rect x="24" y="38" width="12" height="34" {...T} />
+      <rect x="98" y="44" width="18" height="28" {...T} />
+      <rect x="0" y="64" width="120" height="8" fill={F} />
+      <path d="M53 27L67 27Q88 38 98 62Q84 55 77 59Q73 47 64 46L56 46Z" fill={A} />
+      <circle cx="60" cy="15" r="7" fill={F} />
+      <polygon points="50,25 70,25 66,47 54,47" fill={F} />
+      <rect x="53" y="47" width="6" height="17" fill={F} />
+      <rect x="61" y="47" width="6" height="17" fill={F} />
+      <polygon points="50,26 41,40 46,42 52,32" fill={F} />
+      <polygon points="70,26 79,40 74,42 68,32" fill={F} />
+      <polygon points="60,29 62.5,34 68,34.5 64,38 65,43.5 60,41 55,43.5 56,38 52,34.5 57.5,34" fill={A} />
+    </>
+  ),
+
+  // Six stones set round a ring, one of them red: a nod to the Infinity
+  // Stones with no studio artwork in it.
+  mcu: () => (
+    <>
+      <Cut d={circ(60, 36, 28) + circ(60, 36, 22)} />
+      {[0, 60, 120, 180, 240, 300].map((a, i) => (
+        <circle
+          key={a}
+          cx={60 + 25 * Math.cos((a * Math.PI) / 180)}
+          cy={36 + 25 * Math.sin((a * Math.PI) / 180)}
+          r="5.5"
+          fill={i === 0 ? A : F}
+        />
+      ))}
+      <polygon points="60,24 71,43 49,43" {...T} />
+      <circle cx="60" cy="36" r="4" fill={F} />
+    </>
+  ),
+
   // Vidhana Soudha: domed centre, pediment over a colonnade, domed wings.
   blr: () => (
     <>
